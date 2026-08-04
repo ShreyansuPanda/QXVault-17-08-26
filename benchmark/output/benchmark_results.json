@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-07-11T11:47:45.290948",
+  "iterations": 100,
+  "profiles": {
+    "STANDARD_AES": {
+      "avg_encryption_ms": 0.023481000389438123,
+      "median_encryption_ms": 0.02300000051036477,
+      "min_encryption_ms": 0.021499989088624716,
+      "max_encryption_ms": 0.031800009310245514,
+      "std_encryption_ms": 0.001630125489637123,
+      "iterations": 100,
+      "benchmark_duration_ms": 3.02100001135841,
+      "throughput_ops_per_sec": 33101.62185502092,
+      "ciphertext_bytes": 24.9,
+      "nonce_bytes": 12,
+      "encapsulated_key_bytes": 0,
+      "total_payload_bytes": 36.9
+    },
+    "HYBRID_AES_MLKEM": {
+      "avg_encryption_ms": 0.222302001202479,
+      "median_encryption_ms": 0.22109999554231763,
+      "min_encryption_ms": 0.21269998978823423,
+      "max_encryption_ms": 0.27760001830756664,
+      "std_encryption_ms": 0.008692109383836409,
+      "iterations": 100,
+      "benchmark_duration_ms": 23.002700007054955,
+      "throughput_ops_per_sec": 4347.315748556904,
+      "ciphertext_bytes": 24.9,
+      "nonce_bytes": 12,
+      "encapsulated_key_bytes": 1088,
+      "total_payload_bytes": 1124.9
+    }
+  },
+  "comparison": {
+    "latency_overhead_percent": 846.73,
+    "payload_overhead_percent": 2948.51,
+    "throughput_difference_percent": -86.87
+  }
+}

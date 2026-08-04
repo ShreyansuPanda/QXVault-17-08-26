@@ -1,0 +1,26 @@
+# Core framework
+fastapi==0.112.0
+uvicorn[standard]==0.30.5
+
+# HTTP client (used by the Streamlit API wrapper)
+requests==2.32.3
+
+# Streamlit UI
+streamlit==1.38.0
+
+# Data handling & visualisation (used on the Dashboard page)
+pandas==2.2.3
+altair==5.4.1
+
+# Data validation & modelling (used throughout the project)
+pydantic==2.9.2
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+
+# Optional – if you need OpenAPI schema generation / validation
+# (FastAPI already pulls in these, but they are listed for clarity)
+starlette==0.41.2
+# If you use any additional utilities (e.g., for JSON handling)
+orjson==3.10.7

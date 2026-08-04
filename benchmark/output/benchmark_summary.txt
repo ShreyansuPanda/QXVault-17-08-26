@@ -1,0 +1,26 @@
+QxVault Benchmark Summary
+==============================
+Iterations per profile: 100
+
+STANDARD_AES
+  Average Encryption   : 0.023 ms
+  Median Encryption    : 0.023 ms
+  Max Encryption       : 0.032 ms
+  Throughput (ops/sec) : 33101.62
+  Total Payload Bytes  : 36.9
+
+HYBRID_AES_MLKEM
+  Average Encryption   : 0.222 ms
+  Median Encryption    : 0.221 ms
+  Max Encryption       : 0.278 ms
+  Throughput (ops/sec) : 4347.32
+  Total Payload Bytes  : 1124.9
+
+==============================
+Performance Comparison
+==============================
+Latency Overhead      : 846.73 %
+Payload Overhead      : 2948.51 %
+Throughput Difference : -86.87 %
+==============================
+Reports written to E:\QX-VAULT-V3\benchmark\output

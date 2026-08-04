@@ -1,0 +1,1 @@
+"""Rotation package – utilities for key‑rotation decisions."""
