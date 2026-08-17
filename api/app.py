@@ -13,15 +13,15 @@ from ace.engine import AdaptiveCryptographyEngine
 from ace.storage.service import VaultStorageService
 from ace.storage.engine import StorageEngine
 from ace.storage.repository import StorageRepository
-from ace.storage.sqlite_provider import SQLiteProvider
+from ace.storage.storage_factory import get_provider
 
 from .routes import router
 from .service import VaultAPIService
 
 # Initialise backend components – performed once at application start‑up.
 ace_engine = AdaptiveCryptographyEngine()
-sqlite_provider = SQLiteProvider("vault.db")
-repository = StorageRepository(sqlite_provider)
+provider = get_provider()
+repository = StorageRepository(provider)
 storage_engine = StorageEngine(repository)
 vault_storage_service = VaultStorageService(storage_engine)
 

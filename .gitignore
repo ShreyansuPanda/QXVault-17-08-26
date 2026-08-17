@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+vault.db
+
+# Temporary files
+temp.txt
+test.txt
+test2.py
+test4.py
+test5.py
+test6.py
+print_settings.py
+response.txt
+verify.py
+
+# Backup files
+*.bak

@@ -2,6 +2,9 @@ import { PageHeader } from "@/components/ui/page-header";
 import { MetricCard } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { Key, Shield, ClipboardList, FileClock } from "lucide-react";
 
 export default function DashboardPage() {
   return (
@@ -34,6 +37,39 @@ export default function DashboardPage() {
           description="Last 24 hours"
         />
       </div>
+
+      {/* Quick Actions Section */}
+      <Card>
+        <CardHeader className="pb-3">
+          <CardTitle className="text-lg font-semibold text-foreground">
+            Quick Actions
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="pb-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Link href="/secrets">
+              <Button asChild variant="outline" size="default" leftIcon={<Key className="h-4 w-4" />}>
+                Create Secret
+              </Button>
+            </Link>
+            <Link href="/secrets">
+              <Button asChild variant="outline" size="default" leftIcon={<Shield className="h-4 w-4" />}>
+                View Secrets
+              </Button>
+            </Link>
+            <Link href="/policies">
+              <Button asChild variant="outline" size="default" leftIcon={<ClipboardList className="h-4 w-4" />}>
+                Create Policy
+              </Button>
+            </Link>
+            <Link href="/audit-logs">
+              <Button asChild variant="outline" size="default" leftIcon={<FileClock className="h-4 w-4" />}>
+                Audit Logs
+              </Button>
+            </Link>
+          </div>
+        </CardContent>
+      </Card>
 
       {/* Lower Dashboard */}
       <div className="grid gap-6 md:grid-cols-2">
